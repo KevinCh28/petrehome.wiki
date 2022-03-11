@@ -37,4 +37,5 @@
 * index on `[:post_id, :user_id], unique: true`
 * `belongs_to user`
 * `belongs_to post`
+<br>
 // We don't need a separate index for post_id or user_id because the first index adds it for us.
