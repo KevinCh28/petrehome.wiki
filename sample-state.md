@@ -11,7 +11,7 @@
       },
       3: {
         id: 3,
-        authorId: 7,
+        authorId: 36,
       }
     },
     users: {
@@ -28,7 +28,7 @@
         1: {
            id: 1, 
            userId: 27,
-           postId: 1
+           postId: 3
         }
     }
   },
