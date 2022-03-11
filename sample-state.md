@@ -4,14 +4,17 @@
       1: {
         id: 1,
         authorId: 2,
+        followId: [],
       },
       2: {
         id: 2,
         authorId: 6,
+        followId: [],
       },
       3: {
         id: 3,
         authorId: 36,
+        followerId: [27],
       }
     },
     users: {
