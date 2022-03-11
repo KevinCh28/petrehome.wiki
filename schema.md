@@ -14,3 +14,27 @@
 * index on `session_token, unique: true`
 * `has_many posts`
 * `has_many follows`
+## posts
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `author_id` references `users`
+* index on `author_id`
+* `belongs_to author`
+## follows
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `user_id` references `users`
+* `post_id` references `posts`
+* index on `[:post_id, :user_id], unique: true`
+* `belongs_to user`
+* `belongs_to post`
+// We don't need a separate index for post_id or user_id because the first index adds it for us.
