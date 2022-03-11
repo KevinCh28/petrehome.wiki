@@ -9,6 +9,7 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 * Logged in users can create a post to re-home their pet
 * Users can view a list of post
 * Logged in users can edit their post
+* Logged in users can delete their post
 ## 4. Dashboard and Profile (TBD)
 * Users have a private dashboard of followed post
 * Users have a public profile of account
