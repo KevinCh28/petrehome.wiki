@@ -4,3 +4,5 @@ Welcome to the PetRehome Wiki!
 * [MVP List](https://github.com/KevinCh28/petrehome/wiki/mvp-List)
 * [Schema](https://github.com/KevinCh28/petrehome/wiki/schema)
 * [Sample State](https://github.com/KevinCh28/petrehome/wiki/sample-state)
+* [Frontend routes and components] ()
+* [Backend routes](https://github.com/KevinCh28/petrehome/wiki/backend-routes)
