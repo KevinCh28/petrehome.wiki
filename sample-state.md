@@ -38,7 +38,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["Post pet_name cannot be blank"],
+    postForm: ["Post pet_name and pet_age cannot be blank"],
   },
   session: { currentUserId: 27 }
 }
