@@ -4,12 +4,12 @@
       1: {
         id: 1,
         authorId: 2,
-        followId: [],
+        followerId: [],
       },
       2: {
         id: 2,
         authorId: 6,
-        followId: [],
+        followerId: [],
       },
       3: {
         id: 3,
