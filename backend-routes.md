@@ -18,4 +18,4 @@
 * `POST /api/posts` - like a chirp
 * `DELETE /api/posts/:id` - unlike a chirp
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/posts/show.json.jbuilder` view. See Sample State.
+Note: likes does not include a `GET` route because we will have these routes render the `api/posts/show.json.jbuilder` view. See [Sample State](https://github.com/KevinCh28/petrehome/wiki/sample-state).
