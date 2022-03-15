@@ -1,1 +1,6 @@
 ## Frontend Routes
+* `/`
+* 
+* 
+* 
+* 
