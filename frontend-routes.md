@@ -1,18 +1,18 @@
 ## Frontend Routes
 * `/`
-> * `Splash`
+  * `Splash`
 * `/login`
-> * `SessionForm`
+  * `SessionForm`
 * `/signup`
-> * `SessionForm`
+  * `SessionForm`
 * `/dashboard`
-> * `PostIndex`
+  * `PostIndex`
 * `/users/:userId`
-> * `ProfileComponent`
-> * `PostIndex`
+  * `ProfileComponent`
+  * `PostIndex`
 * `/post/new`
-> * `PostForm`
+  * `PostForm`
 * `post/:postId`
-> * `PostShow`
+  * `PostShow`
 * `post/:postId/edit`
-> * `PostForm`
+  * `PostForm`
