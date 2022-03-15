@@ -7,9 +7,11 @@
   * `SessionForm`
 * `/dashboard`
   * `PostIndex`
+    * `PostIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
   * `PostIndex`
+    * `PostIndexItem`
 * `/post/new`
   * `PostForm`
 * `post/:postId`
