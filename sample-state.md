@@ -5,16 +5,28 @@
         id: 1,
         authorId: 2,
         followerId: [],
+        petName: "Coyote",
+        petAge: 1,
+        petBreed: Husky,
+        petGender: F,
       },
       2: {
         id: 2,
         authorId: 6,
         followerId: [],
+        petName: "Nugget"
+        petAge: 3,
+        petBreed: Corgi,
+        petGender: M,
       },
       3: {
         id: 3,
         authorId: 36,
         followerId: [27],
+        petName: "Mango",
+        petAge: 10,
+        petBreed: Yorkshire Terrier,
+        petGender: M,
       }
     },
     users: {
