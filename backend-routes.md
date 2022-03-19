@@ -15,7 +15,5 @@
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
 ### `follows`
-* `POST /api/posts` - like a chirp
-* `DELETE /api/posts/:id` - unlike a chirp
-
-Note: likes does not include a `GET` route because we will have these routes render the `api/posts/show.json.jbuilder` view. See [Sample State](https://github.com/KevinCh28/petrehome/wiki/sample-state).
+* `POST /api/follows` - follow a post
+* `DELETE /api/follows/:id` - unfollow a post
