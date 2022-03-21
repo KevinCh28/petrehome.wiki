@@ -41,5 +41,18 @@
 * index on `[:post_id, :user_id], unique: true`
 * `belongs_to user`
 * `belongs_to post`
+## messages
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `receiver_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `user_id` references `user`
+* `receiver_id` references `user`
+* index on `[:post_id, :user_id], unique: true`
+* `belongs_to user`
+* `belongs_to user`
 <br>
 // We don't need a separate index for post_id or user_id because the first index adds it for us.
