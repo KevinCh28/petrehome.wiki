@@ -35,12 +35,14 @@
         username: "cat_lover",
         email: "cat_lover@mail.com",
         followPostIds: [],
+        messageIds: [1],
       },
       36: {
         id: 36,
         username: "dog_lover",
         email: "dog_lover@mail.com",
         followPostIds: [],
+        messageIds: [],
       }
     },
     follows: {
@@ -49,7 +51,14 @@
            userId: 27,
            postId: 3
         }
-    }
+    },
+    messages: {
+        1: {
+           id: 1,
+           userId: 36,
+           receiverId: 27
+        }
+    },
   },
   ui: {
     loading: true/false,
