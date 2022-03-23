@@ -9,6 +9,7 @@
         petAge: 1,
         petBreed: Husky,
         petGender: F,
+        dogOrCat: "dog",
       },
       2: {
         id: 2,
@@ -18,6 +19,7 @@
         petAge: 3,
         petBreed: Corgi,
         petGender: M,
+        dogOrCat: "dog",
       },
       3: {
         id: 3,
@@ -27,6 +29,7 @@
         petAge: 10,
         petBreed: Yorkshire Terrier,
         petGender: M,
+        dogOrCat: "dog",
       }
     },
     users: {
