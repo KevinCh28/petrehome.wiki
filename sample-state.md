@@ -4,7 +4,6 @@
       1: {
         id: 1,
         authorId: 2,
-        followerId: [],
         petName: "Coyote",
         petAge: 1,
         petBreed: Husky,
@@ -14,7 +13,6 @@
       2: {
         id: 2,
         authorId: 6,
-        followerId: [],
         petName: "Nugget"
         petAge: 3,
         petBreed: Corgi,
@@ -24,7 +22,6 @@
       3: {
         id: 3,
         authorId: 36,
-        followerId: [27],
         petName: "Mango",
         petAge: 10,
         petBreed: Yorkshire Terrier,
@@ -58,8 +55,9 @@
     messages: {
         1: {
            id: 1,
-           userId: 36,
-           receiverId: 27
+           body: "Hello, I am interested in adopting Mango!"
+           userId: 27,
+           receiverId: 36,
         }
     },
   },
