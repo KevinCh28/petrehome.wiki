@@ -1,6 +1,6 @@
 # MVP List
 PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows users browse pets to adopt and make post to re-home their pet.
-## 1. Hosting on Heroku (TBD)
+## 1. Hosting on Heroku (04/21/2022)
 ## 2. New account creation, login, and guest/demo login (TBD)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
