@@ -34,15 +34,11 @@
         id: 27,
         username: "cat_lover",
         email: "cat_lover@mail.com",
-        favoritesIds: [],
-        messageIds: [1],
       },
       36: {
         id: 36,
         username: "dog_lover",
         email: "dog_lover@mail.com",
-        favoritesIds: [],
-        messageIds: [],
       }
     },
     favorites: {
