@@ -5,7 +5,7 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain feature without logging in (adding post to favorites)
-## 3. Post (TBD)
+## 3. Post (04/23/2022)
 * Logged in users can create a post to re-home their pet
 * Users can view a list of post
 ## 4. Message (TBD)
