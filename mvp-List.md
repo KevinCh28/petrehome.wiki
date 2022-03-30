@@ -8,12 +8,11 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 ## 3. Post (TBD)
 * Logged in users can create a post to re-home their pet
 * Users can view a list of post
-* Logged in users can edit their post
 ## 4. Message (TBD)
 * Logged in users can send/receive message to communicate with pet owner
 * Logged in users can view sent/received messages
 ## 5. Search/filter Pets (TBD)
-* Users can search for pets(post) with filter options(distance, size, breed, gender, age)
+* Users can search for pets(post) with filter options(breed, gender, age)
 ## 6. Add post to favorites (TBD)
 * Logged in users can add/remove post from favorites to keep track of interested pets
 ## 7. Production README (TBD)
