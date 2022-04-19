@@ -15,4 +15,5 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 * Users can search for pets(post) with filter options(breed, gender, age)
 ## 6. Add post to favorites (TBD)
 * Logged in users can add/remove post from favorites to keep track of interested pets
+* Logged in users can view their favorited post
 ## 7. Production README (TBD)
