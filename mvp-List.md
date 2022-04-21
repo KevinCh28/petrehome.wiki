@@ -6,14 +6,14 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 * Users can use a demo login to try the site
 * Users can't use certain feature without logging in (adding post to favorites)
 ## 3. Post (04/23/2022)
-* Logged in users can create a post to re-home their pet
+* Logged in user can create a post to re-home their pet
 * Users can view a list of post
 ## 4. Add post to favorites (04/25/2022)
-* Logged in users can add/remove post from favorites to keep track of interested pets
-* Logged in users can view a list of their favorited post
+* Logged in user can add/remove post from favorites to keep track of interested pets
+* Logged in user can view a list of their favorited post
 ## 5. Message (TBD)
-* Logged in users can send/receive message to communicate with pet owner
-* Logged in users can view sent/received messages
+* Logged in user can send/receive message to communicate with pet owner
+* Logged in user can view sent/received messages
 ## 6. Search/filter Pets (TBD)
 * Users can search for pets(post) with filter options(breed, gender, age)
 ## 7. Production README (TBD)
