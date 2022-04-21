@@ -10,7 +10,7 @@ PetRehome, a Petfinder clone, with the concept of rehoming pets, that allows use
 * Users can view a list of post
 ## 4. Add post to favorites (04/25/2022)
 * Logged in users can add/remove post from favorites to keep track of interested pets
-* Logged in users can view their favorited post
+* Logged in users can view a list of their favorited post
 ## 5. Message (TBD)
 * Logged in users can send/receive message to communicate with pet owner
 * Logged in users can view sent/received messages
